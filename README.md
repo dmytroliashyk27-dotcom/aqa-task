@@ -50,7 +50,7 @@ src/
 tests/
   ui/          login, catalog, cart, checkout
   api/         booking-flow, booking-negative
-bonus/         Test Cases/, Automated/
+bonus/         text2pw.mjs (text case → Playwright test), Test Cases/, Automated/
 ```
 
 ## Coverage

@@ -8,7 +8,8 @@
     "test:api": "playwright test --project=api",
     "report": "playwright show-report",
     "typecheck": "tsc --noEmit",
-    "test:bonus": "playwright test --project=bonus"
+    "test:bonus": "playwright test --project=bonus",
+    "text2pw": "node bonus/text2pw.mjs"
   },
   "keywords": [],
   "author": "",

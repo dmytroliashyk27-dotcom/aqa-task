@@ -20,7 +20,7 @@ Framework code lives in `src/`, specs live in `tests/` (only `*.spec.ts` there).
 - `src/data/api.data.ts`: admin credentials, `newBooking()` factory, `NON_EXISTENT_ID`, `bookingFlowData()` for the CRUD flow.
 - `src/api/bookingClient.ts`: API client, the API counterpart of a Page Object. Raw requests (`auth`, `create`, `update`, `patch`, `delete`) return the `APIResponse` untouched; steps (`token`, `createBooking`, `getBooking`, `deleteBooking`) assert that they worked; `expect*` methods hold the assertions (`expectStatus`, `expectResponse`, `expectBooking`, ...).
 - `src/fixtures/api.fixture.ts`: extended `test` with the `api` fixture. API specs import `test` from here; bookings created through `api` are deleted after each test.
-- `bonus/`: text test cases (`Test Cases/`) and their automated versions (`Automated/`), see bonus/README.md.
+- `bonus/`: `text2pw.mjs` pipeline (text case → Playwright test via `claude -p`), text test cases (`Test Cases/`) and their automated versions (`Automated/`), see bonus/README.md.
 - `.env`: environment variables (URLs, credentials), listed in README "Environment". `playwright.config.ts` loads `.env` if present and fails fast if a credential is missing. Credentials come only from env (no defaults in code); URLs have defaults. Never commit `.env`.
 - Imports use the tsconfig path aliases `@pages/*`, `@api/*`, `@fixtures/*`, `@data/*` (all under `src/`). No relative `./` or `../` imports.
 

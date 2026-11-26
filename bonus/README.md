@@ -2,11 +2,16 @@
 
 - `Test Cases/`: 4 test cases as text (steps + expected result).
 - `Automated/`: Playwright tests generated from them by Claude Code in headless mode (`claude -p`).
-- Run: `npm run test:bonus`.
+- `text2pw.mjs`: the pipeline that turns a case into a test.
 
-## How they were generated
+```bash
+npm run text2pw -- "bonus/Test Cases/02-checkout-single-item-tax.txt"   # generate + run one case
+npm run test:bonus                                                     # run all tests in Automated/
+```
 
-The script (not in the repo) sent the case + `CLAUDE.md` + Page Objects to `claude -p`, saved the spec, ran typecheck and the test, and on failure gave the model the error for one retry. The model was told not to change the expected result to match the app.
+## How the pipeline works
+
+`text2pw.mjs` sends the case + `CLAUDE.md` + Page Objects + fixture + data to `claude -p`, saves the spec to `Automated/`, runs typecheck and the test, and on failure gives the model the error for one retry. The model is told not to change the expected result to match the app. It refuses to overwrite an existing spec without `--force` (the specs here have manual edits). A log of every attempt goes to `test-results/text2pw/<case>.md`.
 
 ## Results
 
