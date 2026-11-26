@@ -1,0 +1,12 @@
+Title: Tax on the overview page is 10% of the item total
+
+Preconditions: user standard_user is logged in.
+
+Steps:
+1. Add "Sauce Labs Bolt T-Shirt" to the cart.
+2. Open the cart, press Checkout, fill First Name "Olena", Last Name "Koval", Zip "61000", press Continue.
+
+Expected result:
+- Item total is $15.99.
+- Tax is $1.60 (10%).
+- Total is $17.59.

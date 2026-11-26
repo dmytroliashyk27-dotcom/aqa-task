@@ -1,0 +1,14 @@
+Title: Checkout of one item shows correct tax and total
+
+Preconditions: user standard_user is logged in.
+
+Steps:
+1. Add "Sauce Labs Bike Light" to the cart.
+2. Open the cart and press Checkout.
+3. Enter First Name "Ivan", Last Name "Petrenko", Zip "01001" and press Continue.
+4. On the overview page check the amounts.
+5. Press Finish.
+
+Expected result:
+- Item total is $9.99, Tax is $0.80, Total is $10.79.
+- After Finish the page says "Thank you for your order!" and the cart badge is gone.

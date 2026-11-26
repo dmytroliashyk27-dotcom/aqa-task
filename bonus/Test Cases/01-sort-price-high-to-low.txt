@@ -1,0 +1,11 @@
+Title: Products can be sorted by price from high to low
+
+Preconditions: user standard_user is logged in and is on the Products page.
+
+Steps:
+1. Open the sort dropdown and choose "Price (high to low)".
+
+Expected result:
+- The first product is "Sauce Labs Fleece Jacket" with price $49.99.
+- The last product is "Sauce Labs Onesie" with price $7.99.
+- Every price is less than or equal to the price before it.

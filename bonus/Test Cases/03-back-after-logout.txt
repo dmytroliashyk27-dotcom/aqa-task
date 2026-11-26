@@ -1,0 +1,11 @@
+Title: After logout the browser Back button does not show the catalog
+
+Preconditions: user standard_user is logged in and is on the Products page.
+
+Steps:
+1. Open the menu and click Logout.
+2. Press the browser Back button.
+
+Expected result:
+- The product list is not shown.
+- The user sees the login page with an error saying the page is only available when logged in.
