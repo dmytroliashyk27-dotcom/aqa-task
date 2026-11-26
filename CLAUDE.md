@@ -10,7 +10,7 @@ Playwright + TypeScript test suite for two public demo systems:
 - `npm run typecheck`: must pass before you say a change is done
 - Run a single test: `npx playwright test tests/ui/cart.spec.ts -g "Reset"`
 - Run by tag: `npx playwright test --grep @smoke` (tags: `@smoke`, `@negative`, `@known-bug`)
-- `npm run test:generated`: bonus tests in `bonus/Automated/`
+- `npm run test:bonus`: bonus tests in `bonus/Automated/`
 
 ## Layout
 Framework code lives in `src/`, specs live in `tests/` (only `*.spec.ts` there).

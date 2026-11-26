@@ -2,7 +2,7 @@
 
 - `Test Cases/`: 4 test cases as text (steps + expected result).
 - `Automated/`: Playwright tests generated from them by Claude Code in headless mode (`claude -p`).
-- Run: `npm run test:generated`.
+- Run: `npm run test:bonus`.
 
 ## How they were generated
 

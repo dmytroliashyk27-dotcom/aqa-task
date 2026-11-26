@@ -27,7 +27,7 @@ Optional: `UI_BASE_URL`, `API_BASE_URL` (default: the sites above).
 npm test                     # UI + API, 37 tests
 npm run test:ui
 npm run test:api
-npm run test:generated       # bonus tests
+npm run test:bonus           # bonus tests
 npm run typecheck
 npm run report               # HTML report
 npx playwright test --grep @smoke        # tags: @smoke, @negative, @known-bug
@@ -35,7 +35,7 @@ npx playwright test --grep @smoke        # tags: @smoke, @negative, @known-bug
 
 ## CI
 
-`.github/workflows/tests.yml`: on `push` and `pull_request`, jobs `ui`, `api` and `generated` (bonus) (typecheck + tests).
+`.github/workflows/tests.yml`: on `push` and `pull_request`, jobs `ui`, `api` and `bonus` (typecheck + tests).
 Artifacts: HTML report, JUnit XML, traces/screenshots/videos of failed tests.
 Credentials: GitHub Secrets `UI_USERNAME`, `UI_PASSWORD`, `BOOKER_USER`, `BOOKER_PASSWORD`.
 

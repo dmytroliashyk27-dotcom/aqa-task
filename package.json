@@ -8,7 +8,7 @@
     "test:api": "playwright test --project=api",
     "report": "playwright show-report",
     "typecheck": "tsc --noEmit",
-    "test:generated": "playwright test --project=generated"
+    "test:bonus": "playwright test --project=bonus"
   },
   "keywords": [],
   "author": "",

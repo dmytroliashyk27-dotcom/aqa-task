@@ -38,7 +38,7 @@ export default defineConfig({
     },
     {
       // Bonus: automated versions of the text test cases in bonus/Test Cases.
-      name: 'generated',
+      name: 'bonus',
       testDir: './bonus/Automated',
       use: {
         ...devices['Desktop Chrome'],
